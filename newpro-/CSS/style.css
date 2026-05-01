@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.text-center{
+
+    text-align: center;
+}
+
+.about{
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+.about-lead{
+    font-size: 20px;
+    
+    margin-bottom: 10px;
+    font-style: italic;
+}
+.section-title{
+    font-size: 20px;
+    text-align: center;
+}
+.navbar{
+    display: flex;    
+    justify-content: space-between;
+    align-items: center;
+    flex: auto;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.navbar-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.hero{
+    height: 450px;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(https://s.yimg.com/fz/api/res/1.2/td6k658vNWhFNfvuI61R2A--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD00MTI7cHhvZmY9NTA7cHlvZmY9MTAwO3E9ODA7c3M9MTt3PTM4OA--/https://i.pinimg.com/736x/09/29/f2/0929f2b1dfbb53247e4c9b07b7c5770b.jpg);
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+.hero-title{
+    font-size: 85px;
+}
+.hero-lead{
+    font-size: 40px;
+}
+.hero-btn{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.about{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.about-layout{
+    display: grid;
+    grid-template-columns: 2fr  1fr;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+.about-text{
+    line-height: 1.8;
+}
+.value{
+    background-color: #dcffa0;
+    padding: 35px;
+}
+.value-flex{
+    display: flex;
+    text-align: center;
+    gap: 20px;
+}
+.destinations{
+    padding: 35px;
+}
+.destinations-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+.grid-item img{
+    width: 100%;
+    border: 5px solid #dcffa0;
+    border-radius: 15px;
+}
+.contact{
+    background: lightblue;
+    padding: 35px;
+}
+.contact-card{
+    background-color: #ffffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 550px;
+    margin: auto;
+
+}
+
+label{
+    margin-bottom: 10px;
+    display: block;
+}
+input,textarea{
+    width: 100%;
+    font-size: 20px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+.btn-primary{
+    background: rgb(17, 170, 205);
+    border: none;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+footer{
+    background: #000000;
+    padding: 30px;
+    color: #ffffff;
+    text-align: center;
+
+}
